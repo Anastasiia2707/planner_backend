@@ -1,0 +1,17 @@
+name: planner-baza
+
+services:
+  oracle-db:
+    image: gvenzl/oracle-free:23-slim
+    container_name: planner-oracle
+    restart: unless-stopped
+    ports:
+      - "1521:1521"
+    environment:
+      ORACLE_PASSWORD: Oracle_123
+      APP_USER: planner
+      APP_USER_PASSWORD: Planner_123
+    volumes:
+      - planner-oracle-data:/opt/oracle/oradata
+volumes:
+  planner-oracle-data:
