@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 
 # Planner – REST API
 
